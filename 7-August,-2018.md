@@ -1,0 +1,1 @@
+- Extensions versioning and Magento editions support (15min, Roman Goncharuk)
