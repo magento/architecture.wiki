@@ -1,3 +1,3 @@
 - Extensions versioning and Magento editions support (15min, Roman Goncharuk)
-- Support `sale` operation by Magento payment provider gateway ([PR#9](https://github.com/magento/architecture/pull/9)) (15min, Viktor Tymchynskyi)
-- Extended Configuration for Elasticsearch Analyzer ([PR#17]https://github.com/magento/architecture/pull/17)(15min, Volodymyr Kublytskyi)
+- Support `sale` operation by Magento payment provider gateway ([PR#9](https://github.com/magento/architecture/pull/9), 15min, Viktor Tymchynskyi)
+- Extended Configuration for Elasticsearch Analyzer ([PR#17](https://github.com/magento/architecture/pull/17), 15min, Volodymyr Kublytskyi)
