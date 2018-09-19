@@ -1,0 +1,4 @@
+- https://github.com/magento/architecture/pull/17
+  - Igor Miniailo to review
+  - open question: non-strict schema, inconsistent with other schemas in Magento. Kublytskyi, Miniailo, Melnykov to discuss and decide
+- https://github.com/magento/architecture/pull/26 - James Zetlen
