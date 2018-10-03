@@ -1,1 +1,2 @@
 - Dependencies injected to properties, https://github.com/magento/architecture/pull/32 (Alex Gorkun)
+- All POST requests that don't have form key redirect to home page if the don't implement `\Magento\Framework\App\Action\HttpPostActionInterface` (Igor Melnykov)
