@@ -1,2 +1,1 @@
-- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Evgen Shakshuvarov)
 - Dependencies injected to properties, https://github.com/magento/architecture/pull/32 (Alex Gorkun)
