@@ -1,0 +1,1 @@
+* [Add redeem method to the Gift card API](https://github.com/magento/architecture/pull/34) (Oleksandr Gorkun, 10min)
