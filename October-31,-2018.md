@@ -1,3 +1,3 @@
-- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Eugene S.)
+- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Eugene Sakshuvarov)
 - Remove __sleep and __wakeup, https://github.com/magento/architecture/pull/35 (15min, Oleksandr Gorkun)
 - Remote Code Invoker Design Doc, https://github.com/magento/architecture/pull/37 (25min, Oleksandr Gorkun)
