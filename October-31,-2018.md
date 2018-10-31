@@ -10,3 +10,4 @@
 - Remote Code Invoker Design Doc, https://github.com/magento/architecture/pull/37 (25min, Oleksandr Gorkun)
   - Oleksandr: to address Anton Kril's comments, check how it's aligned with https://github.com/magento/architecture/blob/master/design-documents/service-isolation.md 
 
+🎥 [recording](https://magento.zoom.us/recording/share/tUelN623D5mrFBuRDhrzDjzrXvcpxDYHBMdLL4n276iwIumekTziMw)
