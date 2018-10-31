@@ -1,1 +1,1 @@
-- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Eugene Sakhsuvarov)
+- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Eugene Shakhsuvarov)
