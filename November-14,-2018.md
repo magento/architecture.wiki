@@ -1,1 +1,3 @@
-- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (Eugene Shakhsuvarov)
+- Wishlist Rest API implementation, https://github.com/magento/magento2/pull/16075 (15min, Eugene Shakhsuvarov)
+- Remote Code Invoker Design Doc, https://github.com/magento/architecture/pull/37 (20min, Alex Gorkun)
+- Standard Promises, https://github.com/magento/architecture/pull/42 (15min, Alex Gorkun)
