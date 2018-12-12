@@ -1,1 +1,1 @@
-* Workarounds for blockers described in [MDE Project Structure](https://github.com/magento/architecture/blob/master/design-documents/mde-project-structure.md#blockers) (5 min)
+* Workarounds for blockers described in [MDE Project Structure](https://github.com/magento/architecture/blob/master/design-documents/mde-project-structure.md#blockers) (5 min) @ishakhsuvarov
