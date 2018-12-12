@@ -14,8 +14,7 @@
 
 ### How Topics are Added
 
-1. Listed on a wiki page for the corresponding date (create a new one if not exists) by a Magento core architect/engineer if they have permissions
-1. Requested in the above mentioned slack channel, so it's added to the wiki page by a core architect
+See [How to propose a topic?](https://github.com/magento/architecture#how-to-propose-a-topic)
 
 ### Code of Conduct
 
