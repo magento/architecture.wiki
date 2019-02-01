@@ -7,7 +7,7 @@
 ## Architectural Discussion Meetings
 
 * **Purpose:** discuss architectural solutions for Magento product, transparency with the community
-* **Time:** every Wednesday, 10:30am CST/CDT. See sidebar to find the last date
+* **Time:** every Wednesday, 10:30am CST/CDT
 * **How to join:** BlueJeans [Architectural Discussions](https://bluejeans.com/374721893) call
 * **Recordings:** [Architectural Discussion](https://www.youtube.com/playlist?list=PLDvMskiz68Q3ZVyRsc59IjEqX85LaO8mr) playlist on YouTube
 
