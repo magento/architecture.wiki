@@ -9,6 +9,7 @@
 * **Purpose:** discuss architectural solutions for Magento product, transparency with the community
 * **Time:** every Wednesday, 10:30am CST/CDT
 * **How to join:** BlueJeans [Architectural Discussions](https://bluejeans.com/374721893) call
+* **Meeting minutes:** [future](https://github.com/magento/architecture/issues?q=is%3Aissue+is%3Aopen+label%3A%22meeting+notes%22) and [past](https://github.com/magento/architecture/issues?q=is%3Aissue+label%3A%22meeting+notes%22+is%3Aclosed)
 * **Recordings:** [Architectural Discussion](https://www.youtube.com/playlist?list=PLDvMskiz68Q3ZVyRsc59IjEqX85LaO8mr) playlist on YouTube
 
 ❗️ If no topics listed 1h before the meeting starts, it will be cancelled.
