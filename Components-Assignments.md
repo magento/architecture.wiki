@@ -1,5 +1,5 @@
 If you have any questions about architectural design of the components or you would like to discuss any significant changes in the components you can contact:
-- architects in #appdesign Slack [https://magentocommeng.slack.com/](https://magentocommeng.slack.com/). This is preferable way as it would allow other people to participate and learn from the discussion. Email Community Engineering team engcom@magento.com to join
+- architects in [#appdesign](https://magentocommeng.slack.com/messages/CBSL1DF8B) Slack channel. This is preferable way as it would allow other people to participate and learn from the discussion. [Join](https://join.slack.com/t/magentocommeng/shared_invite/enQtNDUzMDg4Mzc4NTY3LWEyOThjMzY5Zjk2ZGVjZWZmNTU4ZjJkYmQzMWNjY2MwMzRlNDM0ODMyZTVmM2NjODIwOTNjZWQ4NTM2ZjU2YmE) link.
 - or the following architects based on components assignment
 
  Component Group | Component | Owner GitHub (slack)
