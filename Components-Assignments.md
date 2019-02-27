@@ -1,8 +1,6 @@
-If you have any questions about architectural design of the components or you would like to discuss any significant changes in the components you can contact the following architects based on components assignment.
-
-
-If you can't reach the desired architect, please ask for help Community Engineering Team in slack [https://magentocommeng.slack.com/](https://magentocommeng.slack.com/) or email us engcom@magento.com
-
+If you have any questions about architectural design of the components or you would like to discuss any significant changes in the components you can contact:
+- architects in #appdesign Slack [https://magentocommeng.slack.com/](https://magentocommeng.slack.com/). This is preferable way as it would allow other people to participate and learn from the discussion. Email Community Engineering team engcom@magento.com to join
+- or the following architects based on components assignment
 
  Component Group | Component | Owner GitHub (slack)
 ------------- | ------------- | -------------
