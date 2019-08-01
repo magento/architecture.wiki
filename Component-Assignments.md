@@ -349,7 +349,7 @@ Web API | Framework/Api | [Paliarush, Alexander](https://github.com/paliarush) (
 &nbsp; | Module/WebapiSecurity | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush)
 &nbsp; | Webapi/Web Hooks (Obsolete) | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush)
 Admin Notifier | Notifier | [Sentiabov, Yevhen](https://github.com/joni-jones) (@joni-jones)
-Admin JS  | Archtiecture of Admin JavaScript | Jed Mao
+Admin JS  | Archtiecture of Admin JavaScript | [Mao, Jed](https://github.com/jedmao) (@jedmao)
 Deployment Service Isolation | &nbsp; | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
 Separate UI Deployment | &nbsp; | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
 Channels | &nbsp; | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
