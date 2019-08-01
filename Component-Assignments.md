@@ -170,7 +170,6 @@ File system | Framework/File | [Kopylova, Olga](https://github.com/buskamuza) (@
 &nbsp; | Framework/Filesystem | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
 &nbsp; | Framework/System | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
 &nbsp; | Infrastructure/I/O Framework | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
-Framework | Framework | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
 Frontend | Framework/Css | [Levine, Andrew](https://github.com/DrewML) (@Andrew Levine)
 &nbsp; | Framework/Option | [Levine, Andrew](https://github.com/DrewML) (@Andrew Levine)
 &nbsp; | Framework/RequireJs | [Levine, Andrew](https://github.com/DrewML) (@Andrew Levine)
