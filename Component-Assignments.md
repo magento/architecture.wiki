@@ -315,7 +315,7 @@ Staging | Module/Staging | [Kaplya, Anton](https://github.com/akaplya) (@Anton K
 Store | Module/Store | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 Testing frameworks | Framework/TestFramework | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush)
 &nbsp; | Infrastructure/MPAF | [Kasian, Andrii](https://github.com/kandy) (@kandy)
-&nbsp; | Integration testing framework | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush)
+&nbsp; | Integration testing framework | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
 &nbsp; | Magento Functional Testing Framework (MFTF) | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush) <br/> [Kolesnyk, Alex](https://github.com/okolesnyk) (@okolesnyk)
 &nbsp; | Performance Testing Framework (MPAF) | [Kasian, Andrii](https://github.com/kandy) (@kandy)
 &nbsp; | Setup/Upgrade testing framework | [Paliarush, Alexander](https://github.com/paliarush) (@Alex Paliarush)
