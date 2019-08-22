@@ -339,7 +339,7 @@ Validation | Framework/Filter | [Melnikov, Igor](https://github.com/melnikovi) (
 Web API | Framework/Api | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
 &nbsp; | Framework/GraphQL | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
 &nbsp; | Framework/Oauth | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
-&nbsp; | Framework/Service Contracts (do we need this component ?) | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
+&nbsp; | Framework/Service Contracts | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
 &nbsp; | Framework/Webapi | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
 &nbsp; | Module/GraphQL | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
 &nbsp; | Module/Integration | [Paliarush, Alexander](https://github.com/paliarush) (@paliarush)
