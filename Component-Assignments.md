@@ -336,6 +336,7 @@ URL rewrites | Module/UrlRewrite | [Konosov, Andrey](https://github.com/kokoc) (
 &nbsp; | Tools/Web Server Configuration | [Kaplya, Anton](https://github.com/akaplya) (@akaplya)
 Utilities | Framework/Image | [Kopylova, Olga](https://github.com/buskamuza) (@buskamuza)
 &nbsp; | Framework/Mail | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
+Adobe Stock Integration | &nbsp; | [Sentiabov, Yevhen](https://github.com/joni-jones) (@joni-jones)
 Validation | Framework/Filter | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
 &nbsp; | Framework/Validation | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
 &nbsp; | Framework/Validator | [Melnikov, Igor](https://github.com/melnikovi) (@Melnykov)
