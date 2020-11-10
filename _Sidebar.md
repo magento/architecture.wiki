@@ -1,2 +1,1 @@
-- [Component Assignments](https://github.com/magento/architecture/wiki/Component-Assignments)
 - [Services Isolation](https://github.com/magento/architecture/wiki/Services-Isolation) project
